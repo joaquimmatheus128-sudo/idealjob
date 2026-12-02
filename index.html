@@ -8,6 +8,7 @@
     <meta name="keywords" content="Idealjob, empregos, trabalho, gerenciamento socioemocional, desenvolvimento pessoal, carreira, oportunidades de emprego">
     <meta name="author" content="Matheus Joaquim e Kaua Moreira">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/hero.js" defer></script>
 </head>
 <body>
     <header class="cabecalho" id="home">
@@ -42,9 +43,14 @@
                 <a class="botao-hero" href="https://wa.me/" aria-label="Falar com a Ideal Job pelo WhatsApp">Whatsapp</a>
             </div>
             <div class="imagemHero">
-                <img src="assets/imagemHero.png" alt="Profissionais reunidos em uma conversa de trabalho">
+                <button class="comparacao-hero" type="button" aria-label="Comparar com uma empresa sem a Ideal Job" aria-pressed="false">
+                    <img class="foto-hero" src="assets/imagemHero.png" alt="Profissionais reunidos em uma conversa de trabalho">
+                    <img class="foto-conflito-hero" src="assets/empresa-sem-ideal-job.png" alt="" loading="lazy">
+                </button>
+                <span class="legenda-comparacao-hero" aria-hidden="true">Uma empresa sem a Ideal Job</span>
             </div>
         </section>
+        
         <section class="secao-sobre" id="sobre" aria-labelledby="titulo-sobre">
             <h1 class="titulo-sobre" id="titulo-sobre">Sobre</h1>
             <div class="conteudo-sobre">
